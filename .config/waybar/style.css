@@ -1,0 +1,106 @@
+
+*{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    border-radius: 9px;
+    background: transparent;
+    
+}
+
+window#waybar {
+    /* Linear gradients are used because it makes less harsh rounded border radius, gtk bug :p */
+    background-image: linear-gradient(to bottom, #161617 100%);
+    border-radius: 14px;
+    padding: 0px;
+    border-style: groove;
+}
+/* 
+.modules-left {
+	padding: 0px 0px 0px 0px;
+} */
+
+#battery,
+#network,
+#clock,
+#custom-applauncher,
+#tray,
+#workspaces,
+#pulseaudio {
+  background-image: linear-gradient(to bottom, #27232b 100%);
+
+  margin: 6px;
+  margin-right: 0px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  color: #d8cab8;
+
+  border-style: none;
+  transition-duration: 120ms;
+}
+
+#mode { 
+	background-color:#161617;
+	color: #e616f1;
+     	padding: 0px 5px 0px 5px;
+     /*border: 1px solid #2f343a;*/
+}
+#clock {
+  margin: 6px;
+}
+
+#pulseaudio:hover {
+  color: #ac82e9;
+  transition-duration: 120ms;
+}
+
+#workspaces button:hover {
+    color: #ac82e9;
+}
+
+#workspaces button {
+  transition-duration: 100ms;
+  all: initial;
+  min-width: 0;
+  font-weight: bold;
+  color: #d8cab8;
+  margin-right: 0.2cm;
+  margin-left: 0.2cm;
+}
+#battery:hover {
+    color:#ac82e9;
+}
+#clock:hover {
+    color:#ac82e9;
+}
+
+#custom-applauncher {
+  color: #cba6f7;     
+  font-size: 20px;
+}
+
+#network:hover {
+    color:#ac82e9;
+}
+
+#network.warning,
+#network.critical,
+#network.disconnected
+{
+    color:#161617;
+    background-image: linear-gradient(to bottom, #27232b 100%);
+}
+
+#battery.warning,
+#battery.critical,
+#battery.urgent
+{
+    color:#161617;
+    background-image: linear-gradient(to bottom, #e616f1 100%);
+}
+#custom-applauncher {
+  background-image: url("/home/nyxauri/.config/waybar/kuromi.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-width: 24px;
+  min-height: 24px;
+}
